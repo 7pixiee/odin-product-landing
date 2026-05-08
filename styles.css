@@ -1,0 +1,162 @@
+* {
+    --color1: #c50d0d;
+    --color2: #fff8f8;
+    --color3: rgb(186, 125, 136);
+    --color4: rgb(48, 38, 38);
+    font-family:Arial, Helvetica, sans-serif;
+    margin: 0;
+   padding: 0;
+   box-sizing: border-box; 
+}
+
+body {
+    background-color: rgb(250, 246, 240);
+}
+header {
+    width: 100vw;
+    height: 10vh;
+    display: flex;
+    top: 0;
+    left: 0;
+    background-color: var(--color1);
+    justify-content: space-around;
+    gap: 0%;
+    align-items: center;
+}
+.logo {
+    object-fit: cover;
+    width: 25%;
+    height: 100%;
+    margin-left: 15px;
+    
+}
+#navbar ul {
+  display: flex;
+  gap: 50px;
+  padding-right: 110px;
+}
+#navbar li {
+   list-style: none;
+   right: 20px;
+}
+#navbar a {
+    color: #fff8f8;
+    text-decoration:none ;
+    font-size: 1.2rem;
+}
+#home {
+    width: 100%;
+    height: 43vh;
+    background-color: var(--color1);
+    display: flex;
+    justify-content: center;
+    gap: 6%;
+    align-items: center;
+}
+.hero {
+    font-size: large;
+   width: 450px;
+   height: 160px;
+   padding-right: 110px;
+   color:  #fff8f8;
+}
+
+.home-image img  {
+  width: 400px;
+  height: 180px;
+}
+
+.btn {
+ padding: 7px ;
+ margin: 10px 0;
+ border: 0;
+ width: 100px;
+}
+.hero-btn {
+  font-weight:bold;
+  border-radius: 5px;
+  background-color: pink;
+  cursor: pointer;
+  color: var(--color4)
+}
+#about {
+    width: 100%;
+    height: 47vh;
+}
+.about-text {
+    color: var(--color4);
+    text-align: center;
+    margin: 30px;
+    font-size: 1.8rem;
+}
+.products-grid {
+    display: grid;
+    gap: 20px;
+ grid-template-columns: repeat(4, 1fr);
+ justify-items: center;
+ max-width: 900px;
+margin: 0 auto;
+}
+.product-img {
+    width: 150px;
+    height: 150px;
+    border: 3px solid var(--color3);
+    border-radius: 7px;
+    object-fit: cover;
+}
+.product {
+    width: 150px;
+    height: 200px;
+}
+.product-name {
+    color: var(--color4);
+    font-size: 0.9rem;
+    text-align: center;
+}
+.motivational-quote {
+    width: 100%;
+    height: auto;
+    background-color: rgb(236, 219, 222);
+    padding: 80px;
+    font-size: 1.6rem;
+    font-style: italic;
+    text-align: center;
+    color: var(--color4);
+    margin: 20px 0;
+}
+cite {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-left: 400px;
+
+}
+
+#contact {
+    width: 100%;
+    height: 30vh;
+    padding: 200px 20vw;
+}
+.contact-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: var(--color3);
+    border-radius: 6px;
+    color: #fff8f8;
+    padding: 30px;
+    margin: 20px;
+}
+.sign-up {
+    border: 2px solid #fff8f8;
+    border-radius: 5px;
+    color: var(--color2);
+    background-color: rgb(186, 125, 136);
+}
+footer {
+    width: 100%;
+    height: 8vh;
+    background-color: var(--color1);
+    text-align: center;
+    padding: 20px;
+    color: var(--color2);
+}
